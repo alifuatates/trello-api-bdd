@@ -1,0 +1,20 @@
+cat > .gitignore << 'EOF'
+# IntelliJ / IDEA
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Maven / Java
+target/
+surefire-reports/
+
+# Allure
+allure-results/
+allure-report/
+
+# Logs
+*.log
+
+EOF
